@@ -25,20 +25,6 @@ By the end of today's class, every student will:
 
 ---
 
-## 2. Class Plan (2 hours)
-
-| Time | Activity |
-|---|---|
-| 0:00 - 0:20 | Introduction: what is Spring Boot, why it exists |
-| 0:20 - 0:40 | Spring Initializr and project creation |
-| 0:40 - 1:00 | Import into Eclipse, understand the structure and `pom.xml` |
-| 1:00 - 1:15 | Break |
-| 1:15 - 1:25 | Understand `@SpringBootApplication` and the `main` method |
-| 1:25 - 1:50 | Build the controller, landing page and banner, then run |
-| 1:50 - 2:00 | Recap, common errors, homework |
-
----
-
 ## 3. Concept Explanation
 
 ### 3.1 What problem did Spring Boot solve?
@@ -679,12 +665,3 @@ Explain: Spring Boot **checks the classpath**. Web is present, so web is configu
 
 ---
 
-## 14. Preview of Day 2
-
-**Day 2: Configuration, Profiles, `@Value` and DevTools**
-
-- `application.properties` vs `application.yml`
-- Dev and Prod profiles, with different output per profile
-- Injecting config values with `@Value`
-- Auto-restart using DevTools
-- New API: `/api/info`, which shows different output for the dev and prod profiles
